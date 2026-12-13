@@ -40,10 +40,10 @@ There are no missing values. Features cover demographics, socioeconomic backgrou
 |---------------------|-------------|---------------|---------------|------------|-------------|-------------|----------------|
 | Logistic Regression | 0.717       | 0.700         | 0.737         | 0.753      | 0.515       | 0.832       | 0.687          |
 | SVM (RBF)           | 0.721       | 0.705         | 0.742         | 0.747      | 0.530       | 0.838       | 0.665          |
-| Random Forest       | 0.717       | 0.714         | 0.766         | 0.773      | 0.509       | 0.859       | 0.732          |
-| MLP                 | 0.722       | 0.699         | 0.740         | 0.750      | 0.509       | 0.837       | 0.694          |
+| Random Forest       | 0.722       | 0.715         | 0.766         | 0.772      | 0.520       | 0.853       | 0.725          |
+| MLP                 | 0.723       | 0.699         | 0.740         | 0.750      | 0.509       | 0.837       | 0.694          |
 
-All four models perform within about 0.015 macro F1 of each other on the test set. **Enrolled** is the hardest class to predict for every model.
+All four models perform within about 0.016 macro F1 of each other on the test set. **Enrolled** is the hardest class to predict for every model.
 
 ### How early can dropout be predicted?
 
@@ -51,9 +51,9 @@ Test macro F1 by the information available at prediction time:
 
 | Features available     | Logistic Regression | SVM (RBF) | Random Forest | MLP   |
 |------------------------|---------------------|-----------|---------------|-------|
-| Enrollment only        | 0.555               | 0.527     | 0.560         | 0.550 |
-| + Semester 1           | 0.673               | 0.669     | 0.663         | 0.671 |
-| + Semesters 1 and 2    | 0.700               | 0.705     | 0.714         | 0.699 |
+| Enrollment only        | 0.555               | 0.527     | 0.551         | 0.550 |
+| + Semester 1           | 0.673               | 0.669     | 0.662         | 0.670 |
+| + Semesters 1 and 2    | 0.700               | 0.705     | 0.715         | 0.699 |
 
 Most of the predictive signal comes from first semester academic results. Adding the second semester helps less.
 
