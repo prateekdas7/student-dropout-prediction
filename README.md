@@ -72,8 +72,8 @@ Most of the predictive signal comes from first semester academic results. Adding
 ## How to run
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/prateekdas7/student-dropout-prediction.git
+cd student-dropout-prediction
 pip install -r requirements.txt
 jupyter notebook dropout_prediction.ipynb
 ```
