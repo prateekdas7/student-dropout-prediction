@@ -1,0 +1,5 @@
+model,best_params,cv_macro_f1,test_macro_f1,test_accuracy,f1_Dropout,f1_Enrolled,f1_Graduate,recall_Dropout
+LogisticRegression,{'C': np.float64(0.1)},0.7174,0.7001,0.7367,0.7529,0.5149,0.8325,0.6866197183098591
+SVM_RBF,"{'C': 10, 'gamma': 0.003}",0.7206,0.705,0.7424,0.747,0.53,0.838,0.6654929577464789
+RandomForest,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.7215,0.7147,0.7661,0.7715,0.5196,0.853,0.7253521126760564
+MLP,"{'dropout': 0.4, 'hidden': 64, 'lr': 0.001, 'n_layers': 2, 'weight_decay': 0.001}",0.7229,0.6989,0.7401,0.7505,0.5091,0.8372,0.6936619718309859
